@@ -1,7 +1,17 @@
 {
   "seances": [
-    { "public": "Ados / Adultes (+14 ans)", "frequence": "2 séances / semaine", "horaire": "2h, de 20h à 22h", "jours": "Mardi et dimanche" },
-    { "public": "École de glace et Ados (14 ans et moins)", "frequence": "1 séance / semaine", "horaire": "1h15, de 17h30 à 18h45", "jours": "Mercredi" }
+    {
+      "public": "Ados / Adultes (+14 ans)",
+      "frequence": "2 séances / semaine",
+      "horaire": "2h, de 20h à 22h",
+      "jours": "Mardi et dimanche"
+    },
+    {
+      "public": "École de glace et Ados (14 ans et moins)",
+      "frequence": "1 séance / semaine",
+      "horaire": "1h, de 18h à 19h",
+      "jours": "Mercredi"
+    }
   ],
   "note": "Accès à la patinoire 30 minutes avant le début de chaque séance"
 }
